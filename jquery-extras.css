@@ -1,0 +1,41 @@
+/* jquery-extras.css — стили дополнительного задания (jQuery) */
+
+/* Кнопка «Наверх» */
+.jq-to-top {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 50;
+  display: none;
+  padding: 10px 14px;
+  font-family: "Press Start 2P", monospace;
+  font-size: 10px;
+  color: #0b0820;
+  background: #00ffcc;
+  border: 3px solid #0b0820;
+  box-shadow: 4px 4px 0 #0b0820;
+  cursor: pointer;
+}
+
+.jq-to-top:hover {
+  background: #fde047;
+}
+
+/* Фильтр навыков */
+.jq-filter {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: 0 auto 24px;
+}
+
+.jq-filter__btn {
+  opacity: 0.7;
+}
+
+.jq-filter__btn--active {
+  opacity: 1;
+  outline: 3px solid #fde047;
+  outline-offset: 2px;
+}
